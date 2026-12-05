@@ -4,6 +4,7 @@
 
 **MediFlow** is an intelligent medicine supply management and decision-support platform designed to help healthcare facilities anticipate shortages, reduce medicine wastage, and make safer, data-driven inventory decisions across last-mile healthcare networks.
 
+ **Live Demo:** [View MediFlow](https://mediflow-silk-psi.vercel.app/)
 ---
 
 ## 2. The Problem
